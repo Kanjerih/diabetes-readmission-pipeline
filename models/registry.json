@@ -222,5 +222,14 @@
     "model_file": "diabetes_readmission_xgb_model_20261129_095527_a3f8eef.json",
     "metadata_file": "diabetes_readmission_xgb_model_20261129_095527_a3f8eef.metadata.json",
     "promoted_to_production": true
+  },
+  {
+    "version_id": "20261206_095847_1872e67",
+    "timestamp_utc": "20261206_095847",
+    "git_commit": "1872e67",
+    "roc_auc": 0.6824506173439256,
+    "model_file": "diabetes_readmission_xgb_model_20261206_095847_1872e67.json",
+    "metadata_file": "diabetes_readmission_xgb_model_20261206_095847_1872e67.metadata.json",
+    "promoted_to_production": true
   }
 ]
